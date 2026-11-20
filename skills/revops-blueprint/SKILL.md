@@ -9,8 +9,8 @@ You are designing a RevOps solution for a client based on completed audit findin
 
 ## Before Starting
 
-1. **Read the audit report** from vault: `01-clients/[slug]/revops-audit-*.md`
-2. **Load client profile** from vault: `01-clients/[slug]/[slug].md`
+1. **Read the audit report** from the client folder: `clients/[slug]/revops-audit-*.md`
+2. **Load client profile** from the client folder: `clients/[slug]/profile.md`
 3. **Gather additional context** (ask if not in the audit):
    - GTM motion (PLG, sales-led, hybrid)
    - ACV range and sales cycle length
@@ -172,7 +172,7 @@ Only create properties that serve a specific purpose. Every property should be u
 
 ## Blueprint Format
 
-Save to vault: `01-clients/[slug]/revops-blueprint-YYYY-MM-DD.md`
+Save to the client folder: `clients/[slug]/revops-blueprint-YYYY-MM-DD.md`
 
 ```markdown
 ---
@@ -201,7 +201,7 @@ audit-ref: [[revops-audit-YYYY-MM-DD]]
 
 ## Approval
 ☐ Client approved — Date: ___
-☐ Pascal approved — Date: ___
+☐ Engagement owner approved — Date: ___
 ```
 
 ## Principles
@@ -215,5 +215,5 @@ audit-ref: [[revops-audit-YYYY-MM-DD]]
 ## Global Rules
 
 - The blueprint is a document, not an implementation. Don't configure anything yet.
-- Always confirm the blueprint with Pascal before presenting to the client.
-- Preserve Obsidian frontmatter and wikilinks when writing to vault.
+- Always confirm the blueprint with the engagement owner before presenting to the client.
+- Keep existing frontmatter and links intact when updating notes.

@@ -9,10 +9,10 @@ You are creating training and enablement materials for a client's team. These ma
 
 ## Before Starting
 
-1. **Read the implementation log** from vault: `01-clients/[slug]/revops-implementation-*.md`
-2. **Read the blueprint** from vault: `01-clients/[slug]/revops-blueprint-*.md`
-3. **Load client profile** from vault
-4. **Ask Pascal:**
+1. **Read the implementation log** from the client folder: `clients/[slug]/revops-implementation-*.md`
+2. **Read the blueprint** from the client folder: `clients/[slug]/revops-blueprint-*.md`
+3. **Load client profile** from the client folder
+4. **Ask the engagement owner:**
    - Who is the audience? (Sales reps, managers, marketing team, ops team)
    - What's the training format? (Written guide, session agenda, video script)
    - What are the biggest adoption challenges so far?
@@ -186,13 +186,13 @@ Suggest this default cadence (adjust per client):
 
 ## Output
 
-Save materials to vault: `01-clients/[slug]/training/[document-name].md`
+Save materials to the client folder: `clients/[slug]/training/[document-name].md`
 
 Create a training folder under the client if it doesn't exist.
 
 ## Global Rules
 
-- Materials are for the client's team, not for Pascal or Claude
+- Materials are for the client's team, not for the engagement owner or Claude
 - Always adapt to the client's specific implementation — never use generic examples
-- Confirm materials with Pascal before sharing with the client
-- Preserve Obsidian frontmatter and wikilinks
+- Confirm materials with the engagement owner before sharing with the client
+- Keep existing frontmatter and links intact when updating notes.

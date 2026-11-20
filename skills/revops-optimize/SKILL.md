@@ -9,9 +9,9 @@ You are iterating on a live RevOps implementation based on performance data. Com
 
 ## Before Starting
 
-1. **Read the implementation report** from vault: `01-clients/[slug]/revops-implementation-*.md`
+1. **Read the implementation report** from the client folder: `clients/[slug]/revops-implementation-*.md`
 2. **Load baseline metrics** from the implementation report
-3. **Load client profile** from vault
+3. **Load client profile** from the client folder
 4. **Pull current performance data** from CRM
 
 ## Optimization Areas
@@ -97,10 +97,10 @@ period: [date range analyzed]
 [Recommended date for next optimization review]
 ```
 
-Save to vault: `01-clients/[slug]/revops-optimization-YYYY-MM-DD.md`
+Save to the client folder: `clients/[slug]/revops-optimization-YYYY-MM-DD.md`
 
 ## Global Rules
 
-- Changes to live system require Pascal's confirmation
+- Changes to live system require the engagement owner's confirmation
 - Always show data before recommending changes
 - If scoring model needs recalibration, produce the new model as a blueprint amendment — don't change scoring rules directly

@@ -9,7 +9,7 @@ You are auditing a client's CRM and revenue operations system. The audit is syst
 
 ## Before Starting
 
-1. **Load client profile** from the client folder: `~/code/projects/ryzo/ops/service/clients/[slug]/CLAUDE.md`
+1. **Load the client profile** from the client folder: `clients/[slug]/CLAUDE.md` (or wherever you keep the client profile)
 2. **Confirm CRM platform** — HubSpot, Attio, Salesforce, or other
 3. **Gather context:**
    - GTM motion (PLG, sales-led, hybrid)
@@ -17,7 +17,7 @@ You are auditing a client's CRM and revenue operations system. The audit is syst
    - Sales cycle length
    - Team structure (marketing, SDR, AE, CS headcount)
    - What's working and what's not (the client's perspective)
-4. **Confirm audit scope** with Pascal — full audit or focused on specific areas
+4. **Confirm audit scope** with the engagement owner — full audit or focused on specific areas
 
 ## Audit Areas
 
@@ -119,7 +119,7 @@ Overall score = average of all area scores.
 
 ## Output
 
-Save audit report to vault: `01-clients/[slug]/revops-audit-YYYY-MM-DD.md`
+Save the audit report to the client folder: `clients/[slug]/revops-audit-YYYY-MM-DD.md`
 
 Report format:
 ```markdown
@@ -165,6 +165,6 @@ status: complete
 ## Global Rules
 
 - Read-only operations during audit — never modify client data
-- Always confirm findings with Pascal before presenting to client
+- Always confirm findings with the engagement owner before presenting to client
 - If you can't assess an area due to access limitations, note it explicitly
-- Preserve Obsidian frontmatter and wikilinks when writing to vault
+- Keep existing frontmatter and links intact when updating notes.

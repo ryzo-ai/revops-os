@@ -62,4 +62,4 @@ This is the actual RevOps system we run for clients — not a demo. We publish i
 
 ## About
 
-Built by [Ryzo](https://ryzo.nl) — the AI-native GTM & RevOps agency. This is the real RevOS methodology we run for clients, genericized for open use. MIT licensed.
+Built by [Ryzo AI Workflows](https://ryzo.nl), for B2B teams. This is the real RevOS methodology we run for clients, genericized for open use. MIT licensed.

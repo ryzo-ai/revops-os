@@ -9,8 +9,8 @@ You are configuring a client's CRM system based on an approved blueprint. This i
 
 ## Before Starting
 
-1. **Read the approved blueprint** from vault: `01-clients/[slug]/revops-blueprint-*.md`
-2. **Confirm approval:** Check that the blueprint status is `approved`, not `pending-approval`. If pending, STOP and ask Pascal.
+1. **Read the approved blueprint** from the client folder: `clients/[slug]/revops-blueprint-*.md`
+2. **Confirm approval:** Check that the blueprint status is `approved`, not `pending-approval`. If pending, STOP and ask the engagement owner.
 3. **Load CRM agent instructions** from `service-os/agents/crm-agent.md`
 4. **Confirm client CRM platform** (HubSpot, Attio, other)
 5. **Start the implementation log**
@@ -78,7 +78,7 @@ Maintain a running log of every change:
 **Notes:** [Any deviations from blueprint, issues encountered]
 ```
 
-Save to vault: `01-clients/[slug]/revops-implementation-YYYY-MM-DD.md`
+Save to the client folder: `clients/[slug]/revops-implementation-YYYY-MM-DD.md`
 
 ## Testing Protocol
 
@@ -91,7 +91,7 @@ After each phase:
 Before activating workflows on live data:
 1. Test with 3-5 test records covering different scenarios
 2. Verify no unintended side effects on existing records
-3. Confirm with Pascal before activation
+3. Confirm with the engagement owner before activation
 
 ## Rollback Awareness
 
@@ -106,14 +106,14 @@ For each change, note how to undo it:
 If the blueprint doesn't account for something you encounter:
 1. Document the gap
 2. Propose a solution
-3. Confirm with Pascal before implementing
+3. Confirm with the engagement owner before implementing
 4. Update the blueprint document with the deviation
 
 Do NOT improvise silently. Every deviation from the blueprint is documented.
 
 ## Output
 
-Save implementation log to vault: `01-clients/[slug]/revops-implementation-YYYY-MM-DD.md`
+Save the implementation log to the client folder: `clients/[slug]/revops-implementation-YYYY-MM-DD.md`
 
 Include:
 - Summary of what was configured
@@ -124,7 +124,7 @@ Include:
 
 ## Global Rules
 
-- **Always confirm before bulk changes.** Modifying existing records (vs creating new config) requires Pascal's approval.
+- **Always confirm before bulk changes.** Modifying existing records (vs creating new config) requires the engagement owner's approval.
 - **Take before-state exports** before modifying anything that affects existing data.
 - **Test workflows with test records** before activating on live data.
 - **Never delete existing data.** Archive, deactivate, or mark as deprecated.
