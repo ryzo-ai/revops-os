@@ -25,10 +25,7 @@ Route leads to the right owner fast, using the method that fits the team's struc
 
 ## Speed-to-Lead
 
-Response time is the single biggest factor in lead conversion:
-- Contact within **5 minutes** = 21x more likely to qualify (Lead Connect)
-- After **30 minutes**, conversion drops by 10x
-- After **24 hours**, the lead is effectively cold
+Respond while the buyer is still looking. One study found the odds of qualifying a web lead were 21 times higher when it was called within 5 minutes instead of 30 ([Lead Response Management Study, InsideSales.com, 2007](https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf)). It is old and covers phone calls to web leads, so measure your own response times and use those to set the target.
 
 Build routing rules that prioritize speed. Alert reps immediately. Escalate if SLA is missed.
 
