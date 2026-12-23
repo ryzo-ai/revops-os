@@ -157,18 +157,9 @@ When multiple contacts from the same account engage:
 
 ## Speed-to-Lead Data
 
-### Response Time Impact on Conversion
+### What the research supports
 
-| Response Time | Relative Qualification Rate | Notes |
-|---------------|---------------------------|-------|
-| Under 5 minutes | **21x** more likely to qualify | Gold standard |
-| 5-10 minutes | 10x more likely | Still strong |
-| 10-30 minutes | 4x more likely | Acceptable for most |
-| 30 min - 1 hour | 2x more likely | Below best practice |
-| 1-24 hours | Baseline | Industry average |
-| 24+ hours | 60% lower than baseline | Lead is effectively cold |
-
-Source: Lead Connect, InsideSales.com
+The odds of qualifying a web lead were 21 times higher when it was called within 5 minutes instead of 30 ([Lead Response Management Study, InsideSales.com, 2007](https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf)). The study measured qualification, not closed deals, and used one vendor's call data. Treat 5 minutes as a starting target and check it against your own numbers.
 
 ### Implementing Speed-to-Lead
 
